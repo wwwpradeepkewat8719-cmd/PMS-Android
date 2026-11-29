@@ -1,0 +1,18 @@
+============================================================
+BINA ANDROID STUDIO KE FREE CLOUD APK BUILD GUIDE (GITHUB)
+============================================================
+
+1) https://github.com par free account banayein aur ek New Repository banayein
+   (naam rakhein: pms-mobile-app, Private ya Public kuch bhi).
+
+2) Is ZIP ko Extract karke saari files (www, package.json, capacitor.config.json,
+   aur .github folder) us GitHub repository mein upload (Commit) kar dein.
+
+3) GitHub par upar "Actions" tab par click karein:
+   - 2 minute mein "Build PMS Android APK" green tick ke saath complete hoga.
+   - Us par click karke niche "Pradeep-Mobile-Solution-APK" download karein!
+   - Us ZIP ke andar aapka asli app-debug.apk milega — phone mein install kar lein!
+
+4) BHAVISHYA MEIN UPDATE KAISE KAREIN:
+   - Jab bhi nayi pms_app.html mile, bas GitHub par www/index.html ko
+     replace karke Commit kar dein — 2 minute mein naya APK apne aap ban jayega!
